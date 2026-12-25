@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "pictohd": {
+      "url": "https://pictohd.com/mcp?via=mcp",
+      "headers": {
+        "Authorization": "Bearer ${PICTOHD_API_KEY}"
+      }
+    }
+  }
+}
